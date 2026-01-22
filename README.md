@@ -1,0 +1,2 @@
+# skoool
+skool
